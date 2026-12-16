@@ -1,4 +1,4 @@
-# Checklists in the Wild: code and data
+# Checklists in the Wild: analysis code
 
 Manuscript: "Checklists in the Wild: Pre-Activity Checklist Use, Forgotten Equipment, and Near-Misses Among Mountain-Sport Athletes". COMIRB exempt determination 26-2224.
 
