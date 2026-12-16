@@ -1,0 +1,53 @@
+column,question_text
+Status,Response Type
+Progress,Progress
+Duration (in seconds),Duration (in seconds)
+Finished,Finished
+RecordedDate,Recorded Date
+ResponseId,Response ID
+DistributionChannel,Distribution Channel
+UserLanguage,User Language
+Q1,Primary activity:
+Q4,Typical environment:
+Q2,Years of experience:
+Q3,Self-rated experience level:
+Q22,Outdoor purpose:
+Q5,How often do you use a pre-trip or pre-objective checklist?
+Q6,What form?
+Q7,When do you check?
+Q8,What drives you to use a checklist? - Selected Choice
+Q9,What drives you to not use a checklist? - Selected Choice
+Q9_5_TEXT,What drives you to not use a checklist? - Other - Text
+Q10_1,"In the past 2 years, when you've wanted it with you, have you forgotten: - Avalanche beacon"
+Q10_2,"In the past 2 years, when you've wanted it with you, have you forgotten: - Helmet"
+Q10_3,"In the past 2 years, when you've wanted it with you, have you forgotten: - Rope, protection, or belay device"
+Q10_4,"In the past 2 years, when you've wanted it with you, have you forgotten: - Headlamp"
+Q10_5,"In the past 2 years, when you've wanted it with you, have you forgotten: - First aid kit"
+Q10_6,"In the past 2 years, when you've wanted it with you, have you forgotten: - Food or water"
+Q10_7,"In the past 2 years, when you've wanted it with you, have you forgotten: - Sunscreen"
+Q10_8,"In the past 2 years, when you've wanted it with you, have you forgotten: - Correct footwear (Ski boots, rock shoes, etc.)"
+Q10_9,"In the past 2 years, when you've wanted it with you, have you forgotten: - Knife"
+Q10_10,"In the past 2 years, when you've wanted it with you, have you forgotten: - Inreach or SOS device"
+Q10_11,"In the past 2 years, when you've wanted it with you, have you forgotten: - Gopro or Camera"
+Q10_12,"In the past 2 years, when you've wanted it with you, have you forgotten: - To make a route-plan, check avalanche conditions, or check important safety information"
+Q10_13,"In the past 2 years, when you've wanted it with you, have you forgotten: - Radio or walkie talkie"
+Q11_1,"If you forgot an essential item, did you: - Turn around"
+Q11_2,"If you forgot an essential item, did you: - Decide item wasn't essential and continue"
+Q11_3,"If you forgot an essential item, did you: - Continue and experience no consequence"
+Q11_4,"If you forgot an essential item, did you: - Continue and experience a slight inconvenience"
+Q11_5,"If you forgot an essential item, did you: - Continue and increase the activities risk levels"
+Q11_6,"If you forgot an essential item, did you: - Continue and experience injury"
+Q11_7,"If you forgot an essential item, did you: - Continue and experience a severe near-miss"
+Q11_8,"If you forgot an essential item, did you: - Continue and experience a delayed rescue"
+Q11_9,"If you forgot an essential item, did you: - Other"
+Q32,"Have you ever experienced a situation where using a checklist contributed to a problem, oversight, or false sense of preparedness? - Selected Choice"
+Q12,Have you ever experienced a near-miss or dangerous situation caused by forgetting equipment?
+Q13,Did this incident require medical attention?
+Q20,Did this incident cause you to be unable to participate in your primary activity:
+Q14,For how many days were you unable to participate in your primary activity:
+Q16,Experience alone can prevent mistakes
+Q17,Do checklists make people safer or push them to cross the red line?
+Q18,Have you ever felt social pressure not to use a checklist and just go?
+Q19,Would you use a checklist more if it were:
+distribution,Survey distribution (A or B; identical instrument)
+region,Derived: coarse region from geo-IP before coordinates were deleted
